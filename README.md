@@ -46,6 +46,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3718-smallest-missing-multiple-of-k](https://github.com/cryptoujjwal07/Leet-Code/tree/master/3718-smallest-missing-multiple-of-k) |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/cryptoujjwal07/Leet-Code/tree/master/3727-maximum-alternating-sum-of-squares) |
 | [3731-find-missing-elements](https://github.com/cryptoujjwal07/Leet-Code/tree/master/3731-find-missing-elements) |
+| [3842-toggle-light-bulbs](https://github.com/cryptoujjwal07/Leet-Code/tree/master/3842-toggle-light-bulbs) |
 | [3875-construct-uniform-parity-array-i](https://github.com/cryptoujjwal07/Leet-Code/tree/master/3875-construct-uniform-parity-array-i) |
 | [3942-minimum-operations-to-sort-a-permutation](https://github.com/cryptoujjwal07/Leet-Code/tree/master/3942-minimum-operations-to-sort-a-permutation) |
 ## Matrix
@@ -64,6 +65,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1260-shift-2d-grid](https://github.com/cryptoujjwal07/Leet-Code/tree/master/1260-shift-2d-grid) |
 | [3069-distribute-elements-into-two-arrays-i](https://github.com/cryptoujjwal07/Leet-Code/tree/master/3069-distribute-elements-into-two-arrays-i) |
 | [3360-stone-removal-game](https://github.com/cryptoujjwal07/Leet-Code/tree/master/3360-stone-removal-game) |
+| [3842-toggle-light-bulbs](https://github.com/cryptoujjwal07/Leet-Code/tree/master/3842-toggle-light-bulbs) |
 ## Stack
 |  |
 | ------- |
@@ -130,6 +132,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3483-unique-3-digit-even-numbers](https://github.com/cryptoujjwal07/Leet-Code/tree/master/3483-unique-3-digit-even-numbers) |
 | [3718-smallest-missing-multiple-of-k](https://github.com/cryptoujjwal07/Leet-Code/tree/master/3718-smallest-missing-multiple-of-k) |
 | [3731-find-missing-elements](https://github.com/cryptoujjwal07/Leet-Code/tree/master/3731-find-missing-elements) |
+| [3842-toggle-light-bulbs](https://github.com/cryptoujjwal07/Leet-Code/tree/master/3842-toggle-light-bulbs) |
 ## Math
 |  |
 | ------- |
@@ -163,6 +166,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3536-maximum-product-of-two-digits](https://github.com/cryptoujjwal07/Leet-Code/tree/master/3536-maximum-product-of-two-digits) |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/cryptoujjwal07/Leet-Code/tree/master/3727-maximum-alternating-sum-of-squares) |
 | [3731-find-missing-elements](https://github.com/cryptoujjwal07/Leet-Code/tree/master/3731-find-missing-elements) |
+| [3842-toggle-light-bulbs](https://github.com/cryptoujjwal07/Leet-Code/tree/master/3842-toggle-light-bulbs) |
 ## Heap (Priority Queue)
 |  |
 | ------- |
