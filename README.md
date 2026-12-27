@@ -66,6 +66,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3069-distribute-elements-into-two-arrays-i](https://github.com/cryptoujjwal07/Leet-Code/tree/master/3069-distribute-elements-into-two-arrays-i) |
 | [3360-stone-removal-game](https://github.com/cryptoujjwal07/Leet-Code/tree/master/3360-stone-removal-game) |
 | [3842-toggle-light-bulbs](https://github.com/cryptoujjwal07/Leet-Code/tree/master/3842-toggle-light-bulbs) |
+| [3894-traffic-signal-color](https://github.com/cryptoujjwal07/Leet-Code/tree/master/3894-traffic-signal-color) |
 ## Stack
 |  |
 | ------- |
@@ -153,6 +154,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3723-maximize-sum-of-squares-of-digits](https://github.com/cryptoujjwal07/Leet-Code/tree/master/3723-maximize-sum-of-squares-of-digits) |
 | [3870-count-commas-in-range](https://github.com/cryptoujjwal07/Leet-Code/tree/master/3870-count-commas-in-range) |
 | [3875-construct-uniform-parity-array-i](https://github.com/cryptoujjwal07/Leet-Code/tree/master/3875-construct-uniform-parity-array-i) |
+| [3894-traffic-signal-color](https://github.com/cryptoujjwal07/Leet-Code/tree/master/3894-traffic-signal-color) |
 ## Sorting
 |  |
 | ------- |
@@ -215,6 +217,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3302-find-the-lexicographically-smallest-valid-sequence](https://github.com/cryptoujjwal07/Leet-Code/tree/master/3302-find-the-lexicographically-smallest-valid-sequence) |
 | [3863-minimum-operations-to-sort-a-string](https://github.com/cryptoujjwal07/Leet-Code/tree/master/3863-minimum-operations-to-sort-a-string) |
 | [3884-first-matching-character-from-both-ends](https://github.com/cryptoujjwal07/Leet-Code/tree/master/3884-first-matching-character-from-both-ends) |
+| [3894-traffic-signal-color](https://github.com/cryptoujjwal07/Leet-Code/tree/master/3894-traffic-signal-color) |
 ## Greedy
 |  |
 | ------- |
